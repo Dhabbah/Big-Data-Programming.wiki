@@ -26,6 +26,10 @@ I was required to follow these steps below to complete this ICP
 # Features: Hadoop and HDFS
 
 # Input
+```sh
+# The first command is for creating a new folder called Khalid
+# The second one is for loading the dataset into HDFS system.
+```
 - hadoop fs -mkdir /user/cloudera/Khalid 
 - hadoop fs -put shakespeare.txt /user/cloudera/Khalid
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/2.JPG)
