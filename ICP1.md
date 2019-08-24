@@ -28,13 +28,22 @@ I was required to follow these steps below to complete this ICP
 # Input
 - hadoop fs -mkdir /user/cloudera/Khalid 
 - hadoop fs -put shakespeare.txt /user/cloudera/Khalid
+![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/2.JPG)
+
 - hdfs dfs -appendToFile word_list.txt /user/cloudera/Khalid/shakespeare.txt
+![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/3.JPG)
+
 - hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt | head -n 5
 - hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt |tail -n 5
+![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/4.JPG)
+
 - touch NewFile.txt
 - hadoop fs -put NewFile.txt /user/cloudera/Khalid
+![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/5.JPG)
 
 # Output
+![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/6.JPG)
+
 # Limitations: There were no limitations.
 # References
 1. https://www.cloudera.com/
