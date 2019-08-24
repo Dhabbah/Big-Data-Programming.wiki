@@ -26,7 +26,15 @@ I was required to follow these steps below to complete this ICP
 **Features:** Hadoop and HDFS
 
 # Input
+- hadoop fs -mkdir /user/cloudera/Khalid 
+- hadoop fs -put shakespeare.txt /user/cloudera/Khalid
+- hdfs dfs -appendToFile word_list.txt /user/cloudera/Khalid/shakespeare.txt
+- hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt | head -n 5
+- hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt |tail -n 5
+- touch NewFile.txt
+- hadoop fs -put NewFile.txt /user/cloudera/Khalid
+
 # Output
 # Limitations: There were no limitations.
 # References
-
+1- https://hortonworks.com/tutorial/manage-files-on-hdfs-via-cli-ambari-files-view/section/1
