@@ -33,10 +33,15 @@ I was required to follow these steps below to complete this ICP
 - hadoop fs -mkdir /user/cloudera/Khalid 
 - hadoop fs -put shakespeare.txt /user/cloudera/Khalid
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/2.JPG)
-
+```sh
+# In order to append the datasets, I used appendToFile.
+```
 - hdfs dfs -appendToFile word_list.txt /user/cloudera/Khalid/shakespeare.txt
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/3.JPG)
-
+```sh
+# These two are for showing some lines from the dataset; however, to display the first five lines, head is used, but I used tail to display the last 5 lines.
+# Note: number 5 is the number of lines that will be displayed.
+```
 - hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt | head -n 5
 - hdfs dfs -cat /user/cloudera/Khalid/shakespeare.txt |tail -n 5
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP1/Documentation/4.JPG)
