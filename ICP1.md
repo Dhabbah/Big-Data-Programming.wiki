@@ -19,6 +19,7 @@ I was given two datasets:
 https://umkc.box.com/s/ums4eav9ms5ejlyo7m5qnruhq917zafr
 - Dataset2: 
 https://umkc.box.com/s/gwha5sfufjat6o1cg2wcbturni9fsvmr
+
 I was required to follow these steps below to complete this ICP
 1- Using the given dataset to load them in hadoop hdfs.
 2- Appending the second file to the first.
@@ -28,8 +29,8 @@ I was required to follow these steps below to complete this ICP
 
 **Features:** Hadoop and HDFS
 
-input:
-output:
-Limitations: There were no limitations.
-References:
+#input:
+#output:
+#Limitations: There were no limitations.
+#References:
 
