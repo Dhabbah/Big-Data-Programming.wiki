@@ -21,11 +21,11 @@ https://umkc.box.com/s/ums4eav9ms5ejlyo7m5qnruhq917zafr
 https://umkc.box.com/s/gwha5sfufjat6o1cg2wcbturni9fsvmr
 
 I was required to follow these steps below to complete this ICP
-1- Using the given dataset to load them in hadoop hdfs.
-2- Appending the second file to the first.
-3- Using Hue to visualize them.
-4- Viewing the first and last lines of the file after merging using hdfs command.
-4- Creating a new file and load it into HDFS and append all files.
+1. Using the given dataset to load them in hadoop hdfs.
+2. Appending the second file to the first.
+3. Using Hue to visualize them.
+4. Viewing the first and last lines of the file after merging using hdfs command.
+4. Creating a new file and load it into HDFS and append all files.
 
 **Features:** Hadoop and HDFS
 
