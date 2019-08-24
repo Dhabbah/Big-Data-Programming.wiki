@@ -23,7 +23,7 @@ I was required to follow these steps below to complete this ICP
 4. Viewing the first and last lines of the file after merging using hdfs command.
 4. Creating a new file and load it into HDFS and append all files.
 
-**Features:** Hadoop and HDFS
+# Features: Hadoop and HDFS
 
 # Input
 - hadoop fs -mkdir /user/cloudera/Khalid 
@@ -37,4 +37,7 @@ I was required to follow these steps below to complete this ICP
 # Output
 # Limitations: There were no limitations.
 # References
-1- https://hortonworks.com/tutorial/manage-files-on-hdfs-via-cli-ambari-files-view/section/1
+1. https://www.cloudera.com/
+2. https://www.virtualbox.org/
+3. https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html
+4. https://hortonworks.com/tutorial/manage-files-on-hdfs-via-cli-ambari-files-view/section/1
