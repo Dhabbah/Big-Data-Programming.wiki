@@ -23,19 +23,72 @@ In order to use MapReduce function through the source code provided. I used Ecli
 ***The mapper function looks like this***
 
 ```sh
+ public static class TokenizerMapper
+            extends Mapper<Object, Text, Text, IntWritable> {
 
+        private final static IntWritable one = new IntWritable(1);
+        private Text word = new Text();
+
+        public void map(Object key, Text value, Context context
+        ) throws IOException, InterruptedException {
+            StringTokenizer itr = new StringTokenizer(value.toString());
+            while (itr.hasMoreTokens()) {
+                word.set(itr.nextToken());
+                context.write(word, one);
+            }
+        }
+    }
 ```
 ***The reducer function looks like this***
 
 ```sh
+    public static class IntSumReducer
+            extends Reducer<Text, IntWritable, Text, IntWritable> {
+        private IntWritable result = new IntWritable();
 
+        public void reduce(Text key, Iterable<IntWritable> values,
+                           Context context
+        ) throws IOException, InterruptedException {
+            int sum = 0;
+            for (IntWritable val : values) {
+                sum += val.get();
+            }
+            result.set(sum);
+            context.write(key, result);
+        }
+    }
 ```
 For task two, I have only modified the mapper, and it looks like this
 ***Note:*** I played around with it by adding some letters like printing words that start with ***"ac"***. Therefore, I have an output for it.
 ```sh
+    public static class TokenizerMapper
+            extends Mapper<Object, Text, Text, IntWritable> {
 
+        private final static IntWritable one = new IntWritable(1);
+        private Text word = new Text();
+
+        public void map(Object key, Text value, Context context
+        ) throws IOException, InterruptedException {
+            StringTokenizer itr = new StringTokenizer(value.toString());
+            while (itr.hasMoreTokens()) {
+                String token = itr.nextToken();
+                if(token.startsWith("a")){
+                    word.set(token);
+                    context.write(word, one);
+                }
+            }
+        }
+    }
 ```
 ***Note:*** full source code is available in ICP2 source directory
+
+# Implementation
+After saving the source code into .jar file I have used these two commands:
+```sh
+# hadoop jar WordCount.jar dhabbah.com.mapreduce.WordCount /user/cloudera/ICP2/sample.txt /user/cloudera/ICP2/output
+# hadoop jar WordCount.jar dhabbah.com.mapreduce.WordCountA /user/cloudera/ICP2/sample.txt /user/cloudera/ICP2/output
+```
+The difference between them is the class name. WordCount is for the first task while the other is for the second one.
 
 # Output
 1- Here is the output for the wordcount
