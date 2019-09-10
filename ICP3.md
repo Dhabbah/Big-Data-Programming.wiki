@@ -1,11 +1,11 @@
 # Topic ICP 3 (Using MapReduce to perform Matrix Multiplier) 
 
 # Introduction
-This wiki explains what I have implemented for ICP-3 Big Data Programming. MapReduce is used to perform a Matrix Multiplication. In math, it is a binary operation which produces a matrix from two matrices. It performs the elements multiplication by rows and columns, then collecting the whole element of array.
+This wiki explains what I have implemented for ICP-3 Big Data Programming. MapReduce is used to perform a Matrix Multiplication. In math, it is a binary operation which produces a matrix from two matrices. It performs the elements multiplication by rows and columns, then collecting the whole element of the array.
 
 ## Concept
 - ***Map function*** will produce a key and value for each element in the matrix provided. 
-- ***Reduce function*** will sort the key value pairs and determine which values need to multiple together. After the multiplication, it determines which ones need to be added together.
+- ***Reduce function*** will sort the key-value pairs and determine which values need to multiply together. After the multiplication, it determines which ones need to be added together.
  
 ## Task
 - Create a MapReduce Program to perform the task of matrix multiplication.
@@ -39,7 +39,7 @@ Then I used the following command to perform MapReduce after using Eclipse to ex
 $ Hadoop jar ICP3.jar Dhabbah.com.mapreduce.MatrixMultiply /user/cloudera/ICP3/input /user/cloudera/ICP3/output
 ```
 where:
-- ***ICP3.jar*** is the MapReduce file I created by Eclipse.
+- ***ICP3.jar*** is the MapReduce file I exported by Eclipse.
 - ***dhabbah.com.mapreduce*** is the name of the package.
 - ***MatrixMultiply*** is the name of the class.
 - ***/user/cloudera/ICP3/input*** is the path to my input files.
