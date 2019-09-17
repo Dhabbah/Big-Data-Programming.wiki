@@ -7,7 +7,7 @@ This wiki explains what I have implemented for ICP-4 Big Data Programming. Hive,
 
 - Create a Hive Table and Perform Queries for Use Case based on [Petrol Data](https://umkc.app.box.com/s/7umnwj8u6rhtmegrqg13vgf1qs4qdtw0). 
 - Create a Hive Table and Perform Queries for Use Case based on [Olympics Data](https://umkc.box.com/s/f918eea7k6mw6h7qiwj4b8im97c6hy84). 
-- Create Hive Tables and Perform Queries for Use Case based on[ Movielens dataset](https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x) which has 3 datasets as movies, users and ratings.
+- Create Hive Tables and Perform Queries for Use Case based on[ Movielens dataset](https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x) which has 3 datasets as ***movies***, ***users*** and ***ratings***.
 
 # Configurations
 - Install Virtual Box.
@@ -70,7 +70,7 @@ $ select country, SUM(gold) from olympic GROUP BY country;
  ```
 6. Which country got medals for Shooting, year-wise classification
 ```sh
-$ select country, year, SUM(gold) from olympic where sport = "Shooting" GROUP BY year
+$ select country, year, SUM(total) from olympic where sport = "Shooting" GROUP BY year
  ```
 
 ## Task 3
@@ -89,7 +89,7 @@ $ create table users (user_Id INT, gender STRING) row format delimited fields te
 
 $ load data local inpath "/home/cloudera/Desktop/ICP4/input/users.txt" into table users;
  ```
-2. ***For movies table: *** List all movies with a genre of movie is “Action” and “Drama”
+2. ***For movies table:*** List all movies with a genre of movie is “Action” and “Drama”
 ```sh
 # select title FROM movies where genres = "Action|Drama";
  ```
@@ -112,6 +112,6 @@ $ select m.title FROM movies m JOIN ratings r ON(m.movie_Id = r.movie_Id) where 
 
 # References
 1. https://mapr.com/products/apache-hive/
-2. 
-3. 
+2. https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
+3. http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
 4. 
