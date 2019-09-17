@@ -122,7 +122,7 @@ $ select movie_Id FROM ratings WHERE rating = "5";
 
 4. Find top 11 average rated "Action" movies with descending order of rating.
 ```sh
-$ select m.movie_Id, m.title, AVG(r.rating) avg_rating FROM movies as m JOIN ratings as r ON(m.movie_Id = r.movie_Id) where m.genres = "Action" GROUP BY m.movie_Id,  m.title ORDER BY avg_rating DESC limit 1
+$ select m.movie_Id, m.title, AVG(r.rating) avg_rating FROM movies as m JOIN ratings as r ON(m.movie_Id = r.movie_Id) where m.genres = "Action" GROUP BY m.movie_Id,  m.title ORDER BY avg_rating DESC limit 11;
  ```
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP4/Documentation/Task3-4-0.JPG)
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP4/Documentation/Task3-4.JPG)
