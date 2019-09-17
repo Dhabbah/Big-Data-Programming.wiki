@@ -91,11 +91,11 @@ $ load data local inpath "/home/cloudera/Desktop/ICP4/input/users.txt" into tabl
  ```
 2. ***For movies table:*** List all movies with a genre of movie is “Action” and “Drama”
 ```sh
-# select title FROM movies where genres = "Action|Drama";
+$ select title FROM movies where genres = "Action|Drama";
  ```
 3. ***For Ratings table:*** List movie ids of all movies with a rating equal to 5.
 ```sh
-# select movie_Id FROM ratings WHERE rating = "5" limit 5;
+$ select movie_Id FROM ratings WHERE rating = "5";
  ```
 4. Find top 11 average rated "Action" movies with descending order of rating.
 ```sh
