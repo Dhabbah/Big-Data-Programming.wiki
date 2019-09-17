@@ -112,6 +112,9 @@ $ select m.title FROM movies m JOIN ratings r ON(m.movie_Id = r.movie_Id) where 
 
 # References
 1. https://mapr.com/products/apache-hive/
-2. https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
-3. http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
-4. 
+2. https://data-flair.training/blogs/hive-join/
+3. https://www.guru99.com/hive-queries-implementation.html
+4. https://www.geeksforgeeks.org/sql-order-by/
+5. https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
+6. http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
+7. https://www.w3schools.com/sql/sql_orderby.asp
