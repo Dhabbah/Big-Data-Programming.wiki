@@ -165,7 +165,7 @@ $ sqoop import --connect jdbc:mysql://localhost/db1 --username root --password c
 
 ### Statistics
 ```sh
-$ analyze table New_Aarticle compute statistics;
+$ analyze table New_article compute statistics;
  ```
 ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/ICP5/Documentation/Task3/Task3-4.JPG)
 
