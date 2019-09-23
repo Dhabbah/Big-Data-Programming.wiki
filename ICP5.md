@@ -16,9 +16,9 @@ This tool can be used to load directly into Hive or Hbase tables by using the co
 
 # Tasks
 
-- ***[Task 1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP5#Task-3) :*** Use ***Sqoop*** to import and export MySQL Tables to HDFS.
-- Create Hive Tables through HQL Script, Use ***Sqoop*** to import and export tables to Relational Databases.
-- Perform three queries from databases.
+- ***[Task 1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP5#Task-1) :*** Use ***Sqoop*** to import and export MySQL Tables to HDFS.
+- ***[Task 2](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP5#Task-2) :*** Create Hive Tables through HQL Script, Use ***Sqoop*** to import and export tables to Relational Databases.
+- ***[Task 3](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP5#Task-3) :*** Perform three queries from databases.
 
 # Configurations
 - Install Virtual Box.
