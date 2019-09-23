@@ -1,4 +1,4 @@
-# Topic ICP 5 (Using sqoop to Transfer some Data) 
+# Topic ICP 5 (Using Sqoop to Transfer some Data) 
 
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP5/Documentation/1920px-Apache_Sqoop_logo.svg.png)
 ---
@@ -16,7 +16,7 @@ This tool can be used to load directly into Hive or Hbase tables by using the co
 
 # Tasks
 
-- Use ***Sqoop*** to import and export MySQL Tables to HDFS.
+- ***[Task 1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP5#Task-3) :*** Use ***Sqoop*** to import and export MySQL Tables to HDFS.
 - Create Hive Tables through HQL Script, Use ***Sqoop*** to import and export tables to Relational Databases.
 - Perform three queries from databases.
 
