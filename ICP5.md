@@ -25,9 +25,10 @@ This tool can be used to load directly into Hive or Hbase tables by using the co
 - Install and open Cloudera in VM.
 - Install java and sqoop.
 - Install MySQL.
+- Install Hive
 
 # Features: 
-- Hadoop, HDFS, Cloudera, MySQL, and sqoop.
+- Hadoop, HDFS, Cloudera, MySQL, Hive,  and sqoop.
 
 
 # Input/Output
@@ -72,7 +73,7 @@ $ sqoop import --connect jdbc:mysql://localhost/db1 --username root --password c
  ```
 ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/ICP5/Documentation/Task1/Task1-1-1.JPG)
 
-***note:*** this command should not be from MySQL shell.
+***Note:*** This command should not be from MySQL shell.
 ---
 ***Result***: to show the result of the importing step, I used the following commands.
 ```sh
