@@ -3,7 +3,7 @@
 # Introduction
 This wiki explains what I have implemented for ICP-6 Big Data Programming. I used Apache Solr, a tool written in Java for Full-text search.
 
-As mentioned in the lesson plan file "***Solr*** is highly reliable, scalable and fault-tolerant, providing distributed indexing, replication, and load-balanced querying, automated failover and recovery, centralized configuration and more. Solr powers the search and navigation features of many of the world's largest internet sites."
+As mentioned in the lesson plan file, "***Solr*** is highly reliable, scalable and fault-tolerant, providing distributed indexing, replication, and load-balanced querying, automated failover and recovery, centralized configuration and more. Solr powers the search and navigation features of many of the world's largest internet sites."
 
 ## Tasks
 
