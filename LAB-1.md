@@ -76,9 +76,18 @@ Finally, the rest is just the main class to set up the classes, and input and ou
 
 ![MainClass](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/MainClass.JPG)
 
-## Input/Output
+## Input/Output  (Using the Hue tool to display the input and output data)
 
-### Using Hue tool to display the input and output data.
+This is how the data looks in The Hadoop file system using the Hue tool.
+![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/input.JPG)
+
+Here is how it looks after running the MapReduce on the data.
+![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/running.JPG)
+
+The output below shows the common friends.
+
+![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/output.JPG)
+
 
 # Dataset
 You can find the dataset used in this phase [here](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB/Source/Dataset/Task1/CFriends.txt).
