@@ -89,7 +89,7 @@ The output below shows the common friends.
 ![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/output.JPG)
 
 
-# Dataset
+## Dataset
 You can find the dataset used in this phase [here](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB/Source/Dataset/Task1/CFriends.txt).
 
 ## Evaluation
@@ -101,8 +101,22 @@ Using this tool to find common friends is functional and efficient.
 This phase aims to use the MapReduce tool to run the map and reduce functions in order to find common friends and visualize the result by using Hue.  First, we put the data into the Hadoop file system. Then we run the MapReduce tools using Hadoop. After that, we display the result on Hue.
 
 # Phase 2
+## Objective
+## Approach
+## Workflow
+## Input/Output
+## Dataset
+## Evaluation
+## Conclusion
 
 # Phase 3
+## Objective
+## Approach
+## Workflow
+## Input/Output
+## Dataset
+## Evaluation
+## Conclusion
 
 # Team Contribution:
 
