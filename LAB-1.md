@@ -70,7 +70,7 @@ The below image explains the MapReduce workflow function.
 ### Using Hue tool to display the input and output data.
 
 # Dataset
-You can find the dataset used in this phase here.
+You can find the dataset used in this phase [here](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB/Source/Dataset/Task1/CFriends.txt).
 
 ## Evaluation
 
@@ -80,6 +80,9 @@ Using this tool to find common friends is functional and efficient.
 
 This phase aims to use the MapReduce tool to run the map and reduce functions in order to find common friends and visualize the result by using Hue.  First, we put the data into the Hadoop file system. Then we run the MapReduce tools using Hadoop. After that, we display the result on Hue.
 
+# Phase 2
+
+# Phase 3
 
 # Team Contribution:
 
