@@ -64,6 +64,17 @@ The below image explains the MapReduce workflow function.
 
 ### Implementing and utilizing MapReduce.
 
+The below code snippet is about the map function, where taking the input data and mapping it to key and value is occurred.
+
+![MapFFriendClass](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/MapFFriendClass.JPG)
+
+The second code snippet is doing the reducing function to shuffle and sort the data that received as key and value.
+
+![ReduceFFriendClass](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/ReduceFFriendClass.JPG)
+
+Finally, the rest is just the main class to set up the classes, and input and output paths.
+
+![MainClass](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/MainClass.JPG)
 
 ## Input/Output
 
