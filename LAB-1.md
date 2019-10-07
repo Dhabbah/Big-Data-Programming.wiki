@@ -101,14 +101,100 @@ Using this tool to find common friends is functional and efficient.
 This phase aims to use the MapReduce tool to run the map and reduce functions in order to find common friends and visualize the result by using Hue.  First, we put the data into the Hadoop file system. Then we run the MapReduce tools using Hadoop. After that, we display the result on Hue.
 
 # Phase 2
-## Objective
-## Approach
-## Workflow
-## Input/Output
-## Dataset
-## Evaluation
-## Conclusion
+For phase two, we almost have a similar objective and approach as phase 1. However, the dataset we used is different, which is a Youtube dataset.
+The main objectives (***tasks***) are:
+- Getting the top five categories and the maximum number of videos uploaded with it.
+- Display the top ten rated videos on Youtube. 
 
+## Workflow
+Both tasks almost have the same diagram below.
+![Youtube](1)
+
+## Input/Output
+- ***First task:*** Getting the top five categories.
+
+### Step 1: Download Youtube dataset.
+![Youtube](1)
+### Step 2: Copy the data into HDFS.
+- First, creating the directory by using the following command:
+```sh
+$ HDFS DFS -MKDIR /usr/mine/youtube
+ ```
+- Putting the data into HDFS:
+```sh
+$ HDFS DFS -PUT youtubedata.txt /usr/mine/youtube
+ ```
+
+![Youtube](1)
+
+### Step 3: Run out jar file.
+```sh
+$ HADOOP JAR top5.jar categories /usr/mine/youtube/youtubedata.txt /output
+ ```
+
+![Youtube](1)
+
+### Step 4: Using Hue to visualize the data.
+
+![Youtube](1)
+
+### Step 5: Getting the top five categories.
+```sh
+$ HDFS DFS -CAT /usr/mine/youtube/output/part-r-00000 |sort -n -k2 -r | head  -n5
+ ```
+
+- Here sort ***–n –k2 –r | head –n5*** gets you the top 5 categories by going through the file that we just created using the map-reduce.
+- ***Sort*** simply sorts the data
+- ***–n*** is used for sorting numerically
+- ***–k2*** is used to indicate second column
+- ***–r*** is for recursively performing operation till EOF
+- ***head –n5*** is here to get the first 5 values
+
+![Youtube](1)
+
+## Complete MAP and REDUCE Code is below:
+### The Mapper
+
+![Youtube](1)
+
+### The Reducer
+![Youtube](1)
+
+- ***Second Task***
+### Step 1: The dataset is already Downloaded, we just run the new Jar file, ***toprated.jar***, on our youtubedata.txt file by using the below command.
+```sh
+$ HADOOP JAR toprating.jar rating /usr/mine/youtube/youtubedata.txt /usr/mine/youtube/output10
+ ```
+![Youtube](1)
+
+### Step 2: Visualizing the data in Hue.
+
+![Youtube](1)
+
+### Step 3: Getting our top ten most rated videos.
+```sh
+$ HDFS DFS -CAT /usr/mine/youtube/output10/part-r-00000 | sort -n -k2 -r | head n10
+ ```
+- Here sort ***–n –k2 –r | head –n10*** gets you the top 10 rated videos by going through the file that we just created using the map-reduce.
+- ***Sort*** simply sorts the data
+- ***–n*** is used for sorting numerically
+- ***–k2*** is used to indicate second column
+- ***–r*** is for recursively performing operation till EOF
+- ***head –n10*** is here to get the first 10 values
+
+![Youtube](1)
+
+## Complete MAP and REDUCE Code is below:
+### The Mapper
+
+![Youtube](1)
+
+### The Reducer
+![Youtube](1)
+
+
+## Dataset
+The dataset used for the Youtube phase is [https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu](here)
 # Phase 3
 ## Objective
 ### For Hive
