@@ -108,13 +108,13 @@ The main objectives (***tasks***) are:
 
 ## Workflow
 Both tasks almost have the same diagram below.
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/workflow.jpg)
 
 ## Input/Output
 - ***First task:*** Getting the top five categories.
 
 ### Step 1: Download Youtube dataset.
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s1.png)
 ### Step 2: Copy the data into HDFS.
 - First, creating the directory by using the following command:
 ```sh
@@ -125,18 +125,18 @@ $ HDFS DFS -MKDIR /usr/mine/youtube
 $ HDFS DFS -PUT youtubedata.txt /usr/mine/youtube
  ```
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s2.png)
 
 ### Step 3: Run out jar file.
 ```sh
 $ HADOOP JAR top5.jar categories /usr/mine/youtube/youtubedata.txt /output
  ```
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s3.png)
 
 ### Step 4: Using Hue to visualize the data.
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s4.png)
 
 ### Step 5: Getting the top five categories.
 ```sh
@@ -150,15 +150,15 @@ $ HDFS DFS -CAT /usr/mine/youtube/output/part-r-00000 |sort -n -k2 -r | head  -n
 - ***–r*** is for recursively performing operation till EOF
 - ***head –n5*** is here to get the first 5 values
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s5.png)
 
 ## Complete MAP and REDUCE Code is below:
 ### The Mapper
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s6.png)
 
 ### The Reducer
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s7.png)
 
 - ***Second Task***
 ### Step 1: The dataset is already Downloaded, we just run the new Jar file, ***toprated.jar***, on our youtubedata.txt file by using the below command.
