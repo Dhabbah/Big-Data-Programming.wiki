@@ -339,3 +339,6 @@ You can click on [Super Heroes Dataset](https://www.kaggle.com/claudiodavi/super
 [6]. Managing Cloudera Search (solrctl Reference), https://www.cloudera.com/documentation/enterprise/5-14-x/topics/search_solrctl_ref.html
 
 [7]. LAB ASSIGNMENT #1, https://umkc.app.box.com/s/3h8hbrkz15ju5sw8k9906hyxkvk54t68
+
+[8]. [The Video for this lab](https://www.youtube.com/watch?v=rT0RVFQ_FWA&feature=youtu.be)
+
