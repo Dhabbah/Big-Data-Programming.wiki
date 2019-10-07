@@ -137,5 +137,12 @@ This phase aims to use the MapReduce tool to run the map and reduce functions in
 - The report was done by 
 
 # Reference
-1. MapReduce Algorithm Example https://www.journaldev.com/8848/mapreduce-algorithm-example.
-2. MapReduce (Finding Friends) http://stevekrenzel.com/finding-friends-with-mapreduce.
+[1]. MapReduce Algorithm Example, https://www.journaldev.com/8848/mapreduce-algorithm-example.
+
+[2]. MapReduce (Finding Friends), http://stevekrenzel.com/finding-friends-with-mapreduce.
+
+[3]. MapReduce Tutorial–Learn to implement Hadoop WordCount Example, https://www.dezyre.com/hadoop-tutorial/hadoop-mapreduce-wordcount-tutorial.
+
+[4]. Class StringTokenizer, https://docs.oracle.com/javase/7/docs/api/java/util/StringTokenizer.html.
+
+[5]. 
