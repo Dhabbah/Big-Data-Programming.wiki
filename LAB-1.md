@@ -111,10 +111,114 @@ This phase aims to use the MapReduce tool to run the map and reduce functions in
 
 # Phase 3
 ## Objective
+### For Hive
+- Understand how Hive works.
+- Create tables in order to use the dataset provided [here](https://www.kaggle.com/claudiodavi/superhero-set/data).
+- Implement quires on this dataset and use the built-in functions.
+
+### For Solr
+- Create a collection in Solr so that we can use it for our dataset.
+- Implement quires on the same dataset
+
 ## Approach
-## Workflow
+### Hive
+There are two CSV files used in this dataset. One contains information about the superheroes.
+The second file contains the details of the powers these superheroes have. Both the files have one column named ***name*** in common on which we can apply the join on them.
+For hive queries, we have created two tables by the name of ***hero_info *** and ***hero_power***.
+
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/1.jpg)
+
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/1.jpg)
+
 ## Input/Output
+- The queries performed in the ***hive*** are as follows.
+1. Aggregation Functions
+The query and the result of it are as follows.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q1-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q1-2.jpg)
+
+2. Average of Alignment (good/bad) with respect to Gender.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q2-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q2-2.jpg)
+
+3. Analysis of whether SuperHeroes with No Hair are male or female.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q3-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q3-2.jpg)
+
+4. Counting of Male and Female super Heroes.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q4-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q4-2.jpg)
+
+5. Names of superheroes starting from 'A' with respect to the publisher.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q5-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q5-2.jpg)
+
+6. Marvel and DC superheroes who can fly.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q6-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q6-2.jpg)
+
+7. Human superheroes in Marvel Comics and DC Comics.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q7-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q7-2.jpg)
+
+8. Female superheroes with bad alignment who are powerful.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q8-1.jpg)
+
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q8-2.jpg)
+
+9. Have Multiple powers but are Cyborg.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q9-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q9-2.jpg)
+
+10. Marvel superheroes with multiple powers.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q10-1.jpg)
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/q10-2.jpg)
+
+
+### Solr
+
+The dataset of superheroes is used for the Solr tool to implement some quires. For this, we have created the instance and collection using the following commands:
+
+~~~!
+solrctl config –create hero_config predefinedTemplate –p immutable=falses
+solrctl instancedir –generate $HOME/hero_config
+solrctl collection –create Herlog -c hero_config
+solrctl instancedir –generate /tmp/heroes
+~~~
+
+***Note:***  in order to edit the schema.xml file, we have used the following command.
+~~~!
+gedit /tmp/heroes/conf/shema.xml
+~~~
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/SolrSchema.jpg)
+
+## Input/Output
+- The next queries were performed in the ***Solr*** tool.
+1. Select all queries.
+Select all the values in the Solr using:*:
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q1.jpg)
+2. Solr select specific fields.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q2.jpg)
+3. Selecting a range of weights
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q3.jpg)
+4. Using boot Query to filter female superheroes having the human race.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q4.jpg)
+5. Filter Female superheroes with race human or cyborg using ***proximity search***.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q5.jpg)
+6. Female superheroes with bad alignment.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q6.jpg)
+7. Male superheroes with good alignment having no hair.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q7.jpg)
+8. Having multiple power (superpower) in ascending order.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q8.jpg)
+9. Superheros names starting with "A".
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q9.jpg)
+10. Wild card search.
+![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Solr/q10.jpg)
+
 ## Dataset
+You can click on [Super Heroes Dataset](https://www.kaggle.com/claudiodavi/superhero-set/data) so that you can download it from Kaggle.
+
 ## Evaluation
 ## Conclusion
 
@@ -122,17 +226,19 @@ This phase aims to use the MapReduce tool to run the map and reduce functions in
 
 - Task 1 was done by Khalid Dhabbah (6) ( program and implementation)-100%
 
-- Task 2 was done by Shah Rukh Rukh Khan (15) ( program and implementation)-100%
+- Task 2 was done by Shah Rukh Khan (15) ( program and implementation)-100%
 
 - Task 3 was done by Awais Ahmad Khan (14) ( Queries for the hive, solr and implementation)-100%
 
 - Diagram for Task 1 was done by Khalid Dhabbah (6)-100%
 
-- Diagram for Task 2 was done by Shah Rukh Rukh Khan (15)-100%
+- Diagram for Task 2 was done by Shah Rukh Khan (15)-100%
 
-- Github Wiki was done by 
+- The schema file for Task 3 was done by Awais Ahmad Khan (14)-100%
 
-- The video was done by 
+- Github Wiki was done by Khalid Dhabbah (6)-100%
+
+- The video was done by Shah Rukh Khan (15)-100%
 
 - The report was done by 
 
