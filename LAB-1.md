@@ -11,8 +11,8 @@
 | ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/logo/hadoop-logo.png) | ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/logo/1200px-Apache_Hive_logo.svg.png) | ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/logo/1200px-Apache_Solr_Logo.svg.png) |
 
 # Introduction
-This lab aims to utilize big-data tools, such as ***MapReduce***, ***Hive***, and ***Solr***, to analyze and visualize the data provided. Our lab has three phases. In the first phase, we will have the MapReduce program to find common friends between each other. In Phase 2, we will use the same tool for analyzing YouTube data.
-Consequently, we are going to use Hadoop to implement MapReduce, and Hue to display the result. In the third phase, we will have a dataset called ***name***, and we will create a table and collection to implements quires on it through ***Hive*** and ***Solr***. In this project, we are going to use Cloudera as our environment and Java for the MapReduce function.
+This lab aims to utilize big-data tools, such as ***MapReduce***, ***Hive***, and ***Solr***, to analyze and visualize the data provided. Our lab has three phases. In the first phase, we will have the MapReduce program to find common friends with each other. In Phase 2, we will use the same tool for analyzing YouTube data.
+Consequently, we are going to use Hadoop to implement MapReduce, and Hue to display the result. In the third phase, we will have a dataset called ***name***, and we will create a table and collection to implements quires on it through ***Hive*** and ***Solr***. In this project, we used Cloudera as our environment and Java for the MapReduce function.
 
 # Phase 1
 ## Objective
@@ -49,7 +49,7 @@ E -> B C D
 ( A C ) -> ( B D )
 ( A D ) -> ( B C )
 ~~~
-At this point, we are done with the first person. The same concept is approached for the rest.
+We are done with the first person at this point. The same concept is approached for the rest.
 
 ## Workflow
 The below image explains the MapReduce workflow function.
@@ -81,7 +81,7 @@ Finally, the rest is just the main class to set up the classes, and input and ou
 This is how the data looks in The Hadoop file system using the Hue tool.
 ![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/input.JPG)
 
-Here is how it looks after running the MapReduce on the data.
+After Running the MapReduce on the data, it is going to look like this.
 ![input](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task1/running.JPG)
 
 The output below shows the common friends.
@@ -148,7 +148,7 @@ $ HDFS DFS -CAT /usr/mine/youtube/output/part-r-00000 |sort -n -k2 -r | head  -n
 - ***–n*** is used for sorting numerically
 - ***–k2*** is used to indicate second column
 - ***–r*** is for recursively performing operation till EOF
-- ***head –n5*** is here to get the first 5 values
+- ***head –n5*** is here to get the first five values
 
 ![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s5.png)
 
@@ -180,7 +180,7 @@ $ HDFS DFS -CAT /usr/mine/youtube/output10/part-r-00000 | sort -n -k2 -r | head 
 - ***–n*** is used for sorting numerically
 - ***–k2*** is used to indicate second column
 - ***–r*** is for recursively performing operation till EOF
-- ***head –n10*** is here to get the first 10 values
+- ***head –n10*** is here to get the first ten values
 
 ![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s10.png)
 
@@ -209,7 +209,7 @@ The dataset used for the Youtube phase is [https://umkc.app.box.com/s/69u5uxkf8v
 ## Approach
 ### Hive
 There are two CSV files used in this dataset. One contains information about the superheroes.
-The second file contains the details of the powers these superheroes have. Both the files have one column named ***name*** in common on which we can apply the join on them.
+The second file contains the details of the powers these superheroes have. Both the data have one column named ***name*** in common on which we can apply the join on them.
 For hive queries, we have created two tables by the name of ***hero_info *** and ***hero_power***.
 
 ![query](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task3/Hive/1.jpg)
@@ -334,4 +334,8 @@ You can click on [Super Heroes Dataset](https://www.kaggle.com/claudiodavi/super
 
 [4]. Class StringTokenizer, https://docs.oracle.com/javase/7/docs/api/java/util/StringTokenizer.html.
 
-[5]. 
+[5]. Lucene vs Solr, http://www.lucenetutorial.com/lucene-vs-solr.html
+
+[6]. Managing Cloudera Search (solrctl Reference), https://www.cloudera.com/documentation/enterprise/5-14-x/topics/search_solrctl_ref.html
+
+[7]. LAB ASSIGNMENT #1, https://umkc.app.box.com/s/3h8hbrkz15ju5sw8k9906hyxkvk54t68
