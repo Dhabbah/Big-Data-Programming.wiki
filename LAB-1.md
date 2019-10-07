@@ -219,9 +219,6 @@ Select all the values in the Solr using:*:
 ## Dataset
 You can click on [Super Heroes Dataset](https://www.kaggle.com/claudiodavi/superhero-set/data) so that you can download it from Kaggle.
 
-## Evaluation
-## Conclusion
-
 # Team Contribution:
 
 - Task 1 was done by Khalid Dhabbah (6) ( program and implementation)-100%
