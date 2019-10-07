@@ -321,9 +321,9 @@ You can click on [Super Heroes Dataset](https://www.kaggle.com/claudiodavi/super
 
 - Github Wiki was done by Khalid Dhabbah (6)-100%
 
-- The video was done by Shah Rukh Khan (15)-100%
+- The video was done by Shah Rukh Khan (15)-50% and Awais Ahmad Khan (14)-50%
 
-- The report was done by 
+- The report was done by Khalid Dhabbah (6)-33.33%, Awais Ahmad Khan (14)-33.33%, and Shah Rukh Khan (15)-33.33%
 
 # Reference
 [1]. MapReduce Algorithm Example, https://www.journaldev.com/8848/mapreduce-algorithm-example.
