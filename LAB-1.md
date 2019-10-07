@@ -161,15 +161,15 @@ $ HDFS DFS -CAT /usr/mine/youtube/output/part-r-00000 |sort -n -k2 -r | head  -n
 ![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s7.png)
 
 - ***Second Task***
-### Step 1: The dataset is already Downloaded, we just run the new Jar file, ***toprated.jar***, on our youtubedata.txt file by using the below command.
+### Step 1: The dataset is already Downloaded; we just run the new Jar file, ***toprated.jar***, on our youtubedata.txt file by using the below command.
 ```sh
 $ HADOOP JAR toprating.jar rating /usr/mine/youtube/youtubedata.txt /usr/mine/youtube/output10
  ```
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s8.png)
 
 ### Step 2: Visualizing the data in Hue.
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s9.png)
 
 ### Step 3: Getting our top ten most rated videos.
 ```sh
@@ -182,15 +182,15 @@ $ HDFS DFS -CAT /usr/mine/youtube/output10/part-r-00000 | sort -n -k2 -r | head 
 - ***–r*** is for recursively performing operation till EOF
 - ***head –n10*** is here to get the first 10 values
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s10.png)
 
 ## Complete MAP and REDUCE Code is below:
 ### The Mapper
 
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s11.png)
 
 ### The Reducer
-![Youtube](1)
+![Youtube](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB/Documentation/Task2/s12.png)
 
 
 ## Dataset
