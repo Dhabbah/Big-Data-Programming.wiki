@@ -6,7 +6,7 @@ This wiki explains what I have implemented for ICP-7 Big Data Programming. I use
 
 ## Tasks
 
-- create ***KEYSPACE*** and a table.
+- Create ***KEYSPACE*** and a table.
 - Import the employees' data from the given dataset and apply the following quires: 
 1. List the employee_id, lastname, jobtitle, and hiredate of employee from the employee table. 
 2. List the lastname, salary, of the employees who are clerks.
