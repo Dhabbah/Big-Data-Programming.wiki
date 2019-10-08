@@ -35,8 +35,8 @@ $ sudo service cassandra start
 Kali, Cassandra, and SSL.
 
 # Input/Output
-## Create the table and copy the data into it.
-***First:*** creating the keyspace.
+## Creating the table and copying the data into it.
+***First:*** create the keyspace.
 ```sh
 $ create keyspace data with replication={'class':'SimpleStrategy', 'replication_factor':1};
  ```
