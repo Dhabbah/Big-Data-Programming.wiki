@@ -92,7 +92,7 @@ In order to use ***LIKE***, I had to custom an index.
 $ create custom index fnprefix on employee (lastname) using 'org.apache.cassandra.index.sasi.SASIIndex';
  ```
 
-Query 6:
+## Query 6:
 ```sh
 $ select * from employee where lastname LIKE 'j%';
  ```
