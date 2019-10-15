@@ -10,11 +10,11 @@ I was given two tasks:
 - ***The second task is:*** Take any input of your interest and perform secondary sorting on it.
 
 # Features
-1- Install Java
-2- INstall Python and use pip to install pyspark.
-3- Install spark.
-2- Install Intellij and its plugins Scala.
-3- sbt built.
+1. Install Java
+2. INstall Python and use pip to install pyspark.
+3. Install spark.
+2. Install Intellij and its plugins Scala.
+3. sbt built.
 
 # Input
 Transformations and Actions  are two types in spark RDD operations. For instance, In the wordcount source code, there are already a few transformations, such as map and flatmap.
