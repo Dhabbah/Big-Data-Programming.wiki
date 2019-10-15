@@ -1,5 +1,4 @@
 # Topic ICP 1 Module 2 (Using MapReduce on Spark/Python/Scala) 
-# Students Information
 
 # Introduction
 This wiki explains what I have implemented for ICP-1 Module 2. It is about using MapReduce by Spark and Scala.
