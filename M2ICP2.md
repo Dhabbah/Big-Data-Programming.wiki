@@ -45,7 +45,7 @@ For this task, I also used a method to get the vertexes and their lists in a gra
 
 ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP2/Documentation/2.PNG)
 
-## Another 
+## Breadth-First Search
 I tried to implement Breadth-First Search, as shown below.
 
 
