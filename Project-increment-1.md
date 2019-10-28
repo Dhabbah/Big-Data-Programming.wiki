@@ -40,48 +40,58 @@ Examples of approaches we used in this section are removing null values using tw
 
 First, we have tried to use Python to clean the dataset from null values. We used pandas to read the dataset and get some information about it, as shown below.
 
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+ ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
 
 Then we displayed three rows from the data to have a good idea about it.
  
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+ ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/2.PNG)
 
 
 In order to work with the dataset, we need to know some information about the features like how many objects there are as well as with integer and float numbers.
  
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+ ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/3.PNG)
 
 
 After having excellent knowledge about the datatype used, we displayed the null values in order to know how many they are.
  
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+ ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/4.PNG)
 
 We found out that there is a lot of null values to deal with. In order to clean the null values, most of them are essential, and we cannot use a method like the mean function, which takes the average value and stores it in those null values, so we used dropna to drop the null values as shown below 
  
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+ ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/5.PNG)
 
 Because the number is significantly reduced, we had to use another method to clean the data, so we used Excel pivoting. As a result, we got 51380 rows.
- [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
 
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/6.PNG)
 
  
 Splitting the date 
 DatetimeIndex was used to split the date into three columns as shown below
  
-  [image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/1.PNG)
+  ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/7.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/8.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/Project/Documentation/9.PNG)
 
  
 
-IV. Preliminary Results 
+## IV. Preliminary Results 
+
  	For this increment, we have our dataset clean and ready for implementing the quires through Hadoop stack as well as Spark. 
-V. Project Management
-1-	Implementation status report 
-•	Work completed
+
+## V. Project Management
+
+### Implementation status report 
+**Work completed**
+
 We have cleaned the dataset by using different methods like using the pandas library in Python.
 -	Khalid was able to clean the null values by using pandas, but it reduced the number of rows from 128938 to 23305. 
 -	We needed to use as big data as we could, so Shah Rukh and Awais were working with Excel pivoting, and we got a clean data that has 51380 rows.
 -	Khalid was able to split the column of date into three, day, month, and year.
-•	Work to be completed
+
+**Work to be completed**
+
 By using Apache Hadoop and Spark, we aim to create tables and load the dataset into it. Then we implement queries for use cases based on the crime rate. Consequently, the result of these queries will be used to create visualizations to showcase the insightful findings in the dataset.
 Queries:
 1. List real-life numbers of violence offense with the type of it in Kansas City. [Khalid]
@@ -98,7 +108,7 @@ In addition, everyone is responsible for getting his result ready for the visual
 
 ## VI. Issues and Concerns
 
-	At this point, we do not have any issues. However, we have a concern about whether we are going to be able to develop a dashboard that has backend and frontend for the users so that the users will have an interesting visualization.
+At this point, we do not have any issues. However, we have a concern about whether we are going to be able to develop a dashboard that has backend and frontend for the users so that the users will have an interesting visualization.
 
 ## VII. References
 [1]. KCPD Crime Data 2018: https://data.kcmo.org/Crime/KCPD-Crime-Data-2018/dmjw-d28i/data.
