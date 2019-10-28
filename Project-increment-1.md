@@ -77,8 +77,7 @@ DatetimeIndex was used to split the date into three columns as shown below
  
 
 ## IV. Preliminary Results 
-
- 	For this increment, we have our dataset clean and ready for implementing the quires through Hadoop stack as well as Spark. 
+For this increment, we have our dataset clean and ready for implementing the quires through Hadoop stack as well as Spark. 
 
 ## V. Project Management
 
@@ -105,6 +104,11 @@ Queries:
 9. Find how many Asian, Black or African American, American Indian or Alaska Native, Native Hawaiian or other Pacific Islander, White, and Unknown. [Awais]
 
 In addition, everyone is responsible for getting his result ready for the visualization, and all of us will be working to develop the dashboard. 
+
+- Khalid will be responsible about developing the frontend and backend.
+- Awais will be focusing on data gathering and extraction, and then manual cleaning through excel. Also, trying to make the data online on mongodb to access the data directly.
+- Shah Rukh will be working on the data extraction through API. Data cleaning of longitudes and latitudes and gathering of correct locations through python geolocation API.
+
 
 ## VI. Issues and Concerns
 
