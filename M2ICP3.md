@@ -81,7 +81,10 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output8.PNG)
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
-**Second**: This is a query based on group by using treatment column
+
+**Second**: To fetch the 13th row, I used take.
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input8.PNG)
 
 ## Output
 
