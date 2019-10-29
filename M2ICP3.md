@@ -28,6 +28,9 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input2.PNG)
 
+## Output
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
 **Third**: to find the duplicate records, I used group by with count function.
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input3.PNG)
@@ -40,15 +43,21 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input4.PNG)
 
-## Output
-
-![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input4-1.PNG)
 
+## Output
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output2.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output3.PNG)
 
 **Fifth**: This is a query based on group by using treatment column
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input5.PNG)
+
+## Output
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output4.PNG)
 
 ## Part 2
 
@@ -58,9 +67,17 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input7.PNG)
 
-**Second**: This is a query based on group by using treatment column
+## Output
 
-![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input8.PNG)
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output5.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output6.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output7.PNG)
+
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output8.PNG)
+
+**Second**: This is a query based on group by using treatment column
 
 ## Output
 
