@@ -30,7 +30,8 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ## Output
 
-![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output.PNG)
+
 **Third**: to find the duplicate records, I used group by with count function.
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input3.PNG)
@@ -61,7 +62,7 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ## Part 2
 
-**First**: This is a query based on group by using treatment column
+**First**: I used two different ways to perform join, and I used three aggregate functions.
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/input6.PNG)
 
@@ -73,15 +74,18 @@ To import the dataset and create data frames, I had to use SQLContext. Also, I s
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output6.PNG)
 
+**Aggregate Functions**
+
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output7.PNG)
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output8.PNG)
 
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
 **Second**: This is a query based on group by using treatment column
 
 ## Output
 
-![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output9.PNG)
+![image](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/M2ICP3/Documentation/output10.PNG)
 
 # Limitations: 
 - No limitations.
