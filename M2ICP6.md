@@ -32,7 +32,7 @@ Spark, Python, pyspark
 Install GraphFrame.
 
 # Input
-**First**, I imported the libraries, which are significant for this ICP
+**First**, I imported the libraries, which were significant for this ICP.
 ```sh
 #importing the libraries
 from pyspark import SparkContext, SQLContext
@@ -104,10 +104,12 @@ results.edges.select("src", "dst", "weight").show()
 ```
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/q4.PNG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/q4p2.PNG)
 
 ## output
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/o4.PNG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/o4p2.PNG)
 
 **Part 5:** Save graphs generated to a file
 
@@ -145,7 +147,7 @@ paths.show()
 
 ## output
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/bo3.PNG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/bo2.PNG)
 
 
 # Limitations: 
