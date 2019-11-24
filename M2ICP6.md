@@ -84,6 +84,7 @@ Data.triangleCount().show()
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/o2.PNG)
 
 **Part 3:** Find Shortest Paths w.r.t. Landmarks
+To find the shortest paths, I used shortestPaths and landmarks to determine the locations.
 
 ```sh
 Data.shortestPaths(landmarks=["Japantown", "MLK Library"]).show()
@@ -96,6 +97,8 @@ Data.shortestPaths(landmarks=["Japantown", "MLK Library"]).show()
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/o3.PNG)
 
 **Part 4:** Apply Page Rank algorithm on the dataset
+
+PageRank (PR) is an algorithm used by Google Search to rank websites in their search engine results. It works by counting the number and quality of links to a page to determine a rough estimate of how important is the website.
 
 ```sh
 results = Data.pageRank(resetProbability=0.15, tol=0.01)
@@ -113,6 +116,8 @@ results.edges.select("src", "dst", "weight").show()
 
 **Part 5:** Save graphs generated to a file
 
+To save the graph, I saved the vertices and edges by using write.parquet.
+
 ```sh 
 Data.vertices.write.parquet('vertices')
 Data.edges.write.parquet('edges')
@@ -123,6 +128,8 @@ Data.edges.write.parquet('edges')
 ## Bonus
 
 **Part 1:** Triangle Count
+
+Triangle counting computes the number of triangles passing through each vertex.
 
 ```sh
 result = Data.labelPropagation(maxIter=5)
@@ -137,6 +144,8 @@ result.select("id", "label").show()
 
 
 **Part 2:** Apply BFS algorithm
+
+Breadth-first search (BFS) finds the shortest path(s) from one vertex or **a set of vertices** to another vertex or **a set of vertices).
 
 ```sh
 paths = Data.bfs("id = 'Spear at Folsom'", "id = 'Golden Gate at Polk'")
