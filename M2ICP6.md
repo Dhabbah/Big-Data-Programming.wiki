@@ -73,6 +73,8 @@ Data = GraphFrame(StationDataset, TripDataset)
 
 **Part 2:** Triangle Count
 
+This algorithm is straightforward. It computes the number of triangles passing through each vertex.
+
 ```sh
 Data.triangleCount().show()
 ```
