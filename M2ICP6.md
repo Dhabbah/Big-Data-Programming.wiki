@@ -84,6 +84,7 @@ Data.triangleCount().show()
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP6/Documentation/o2.PNG)
 
 **Part 3:** Find Shortest Paths w.r.t. Landmarks
+
 To find the shortest paths, I used shortestPaths and landmarks to determine the locations.
 
 ```sh
