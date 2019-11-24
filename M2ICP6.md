@@ -130,9 +130,8 @@ Data.edges.write.parquet('edges')
 
 ## Bonus
 
-**Part 1:** Triangle Count
+**Part 1:** Apply Label Propagation Algorithm
 
-Triangle counting computes the number of triangles passing through each vertex.
 
 ```sh
 result = Data.labelPropagation(maxIter=5)
