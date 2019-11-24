@@ -4,6 +4,8 @@
 | :------: | :------: | :------: | 
 | ![image1](https://upload.wikimedia.org/wikipedia/en/thumb/2/29/Apache_Spark_Logo.svg/1200px-Apache_Spark_Logo.svg.png) | ![image1](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png) | ![image1](https://spark.apache.org/docs/latest/img/graphx_logo.png) | 
 
+[a Video Link](https://youtu.be/3o6k0r2m7Tg)
+
 # Introduction
 This ICP aims to utilize GraphX and do Graph analysis using Python. GraphX is Apache Spark's API for graphs and graph-parallel computation. It is based upon RDDs and Spark DataFranes. I used Pyspark to implement it in python. To implement this, I installed graphframes by using pip install graphframes.
 
