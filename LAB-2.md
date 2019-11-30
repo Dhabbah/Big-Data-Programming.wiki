@@ -21,8 +21,16 @@ As a result, we will use IntelliJ to implement MapReduce on **Spark** as well as
 
 ## Approach
 Using the same method we have followed in lab1 to implement it on **Spark** and a different dataset. 
-We had used characters when we implemented lab-1, but for this lab, we are using numbers. Let us say we have six people, person 0, person 1, person 2 and so on.
-Each person has some friends; for instance:
+We had used characters when we implemented lab-1, but for this lab, we are using numbers. Let us say we have five people, A, B, C, D, and E as mentioned in the task provided. The map function will create a key and value for each friend. Then the reducer will have common friends.
+
+## Workflow
+Here is the workflow for the map and reduce functions on mutual friends.
+
+![MapReduce](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/raw/master/LAB1/Documentation/logo/MapReduce.JPG)
+
+## Implementation 
+
+
 
 
 # Section 2: Using the data frame to analyze FIFA World Cup datasets.
