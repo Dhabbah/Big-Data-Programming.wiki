@@ -48,12 +48,6 @@ Here is an example of the output
 ## Dataset
 The dataset used in this section is [here](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Source/Dataset/Task1/facebook_combined.txt).
 
-## Evaluation
-Using MapReduce on Spark to find common friends is functional and efficient. 
-
-## Conclusion
-This section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result.
-
 # Section 2: Using the data frame to analyze FIFA World Cup datasets.
 ## Objective
 - Create a data frame for the dataset we have.
@@ -170,7 +164,9 @@ In order to perform some queries, we first created the data frames.
 
 First, we have created the RDD.
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd.PNG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/RDD.PNG)
+
+Then we implemented some queries on RDD and compared them to the data frames.
 
 **Query 1:** Find who is the winner in the year of 2014 and 2010 in the WorldCup using RDD
 
@@ -212,6 +208,8 @@ First, we have created the RDD.
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd5o.PNG)
 
-## Evaluation
-Implementing some queries in SparkContext, as well as RDD and data frames, is efficient.
+# Evaluation
+Using MapReduce on Spark to find common friends in section one is functional and efficient as well as working with  SparkContext, RDD, and data frames in section two.
 
+# Conclusion
+This lab were divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the section section, we have loaded the dataset into SparkContext, performed some queries, and do some comparistion between RDD and Dataframes.
