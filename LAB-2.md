@@ -212,4 +212,4 @@ Then we implemented some queries on RDD and compared them to the data frames.
 Using MapReduce on Spark to find common friends in section one is functional and efficient as well as working with  SparkContext, RDD, and data frames in section two.
 
 # Conclusion
-This lab were divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the section section, we have loaded the dataset into SparkContext, performed some queries, and do some comparistion between RDD and Dataframes.
+This lab was divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the section, we have loaded the dataset into SparkContext, performed some queries, and do some comparison between RDD and Dataframes.
