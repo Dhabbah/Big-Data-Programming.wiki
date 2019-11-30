@@ -208,6 +208,51 @@ Then we implemented some queries on RDD and compared them to the data frames.
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd5o.PNG)
 
+# Section 3: Using Twitter streaming to implement the Word count.
+
+## Objective
+- Create an app on Twitter to have the credentials to allow us using twitter streaming.
+- Using a socket to have a connection.
+- Implement word count. 
+
+## Approach
+
+In order to access the twitter tweets, we have to create an API from twitter. For that, we have to create a twitter app that will generate four different credentials which are shown as follows.
+
+- Access Token
+- Access token Secret
+- Consumer Key
+- Consumer Token Secret
+
+Getting these credentials allowed us to use the python library called **tweepy** for getting the live stream of tweets.
+
+We have used TCP sockets for this. Once we started the connection, the program started looking for a connection to the client. Once the client is connected, then a connection is established and the socket element is sent to the tweepy function. 
+
+![Image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/port%20connect.JPG)
+
+The tweepy function has an inbuilt function **on_data** which gets the tweets in a JSON format. After getting the data only extract the “**text**” key as it contains the content of the key. Send this via TCP connection to our main file which performs the word count operation on it. Both the client and the server connected on a 9999 port number.
+
+## Input
+
+**First**, Below is the streaming code.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/Streaming.PNG)
+
+**Second**, Tweepy is implemented as shown below. 
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/tweepy.PNG)
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/tweepy2.PNG)
+
+## Output
+
+The bellow images show some output from the twitter streaming 
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/tweet%20word%20count.JPG)
+
+![Image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/tweet%20word%20count%202.JPG)
+
+
 # Evaluation
 Using MapReduce on Spark to find common friends in section one is functional and efficient as well as working with  SparkContext, RDD, and data frames in section two.
 
