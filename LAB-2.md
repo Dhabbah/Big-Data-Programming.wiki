@@ -258,3 +258,34 @@ Using MapReduce on Spark to find common friends in section one is functional and
 
 # Conclusion
 This lab was divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the second section, we have loaded the dataset into SparkContext, performed some queries, and do some comparison between RDD and Dataframes. We have created an app on twitter to have credentials in section three. Then we have created a socket to have a connection. Finally, we used tweepy to implement word count.
+
+# Team Contribution:
+
+- Task 1 was done by Khalid Dhabbah (6)-100%
+
+- Task 2 was done by Khalid Dhabbah (6)-100%
+
+- Task 3 was done by Awais Ahmad Khan (14)-100%
+
+- Task 4 was done by Shah Rukh Khan (15)-100%
+
+- Github Wiki was done by Khalid Dhabbah (6)-100%
+
+- The video was done by Shah Rukh Khan (15)-50% and Awais Ahmad Khan (14)-50%
+
+- The report was done by Khalid Dhabbah (6)-33.33%, Awais Ahmad Khan (14)-33.33%, and Shah Rukh Khan (15)-33.33%
+
+# Reference
+
+[1]. MapReduce Algorithm Example, https://www.journaldev.com/8848/mapreduce-algorithm-example.
+
+[2]. MapReduce (Finding Friends), http://stevekrenzel.com/finding-friends-with-mapreduce.
+
+[3]. MapReduce Tutorial–Learn to implement Hadoop WordCount Example, https://www.dezyre.com/hadoop-tutorial/hadoop-mapreduce-wordcount-tutorial.
+
+[4]. Spark SQL, DataFrames and Datasets Guide, https://spark.apache.org/docs/1.6.0/sql-programming-guide.html.
+
+[5]. SQL Aggregate Functions, https://www.zentut.com/sql-tutorial/sql-aggregate-functions.
+
+[6]. The Video for this lab
+
