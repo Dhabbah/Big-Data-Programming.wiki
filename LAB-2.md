@@ -67,6 +67,8 @@ In order to perform some queries, we first created the data frames.
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/input1.PNG)
 
+### Part 2
+
 **Query 1:** Find who is the winner in the year of 2014 and 2010 in the WorldCup.
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query1i.PNG)
@@ -164,3 +166,48 @@ In order to perform some queries, we first created the data frames.
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/Aggregate1o.PNG)
 
+### Part 3: Using Spark RDD and data-frame to implement five queries.
+
+First, we have created the RDD.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd.PNG)
+
+**Query 1:** Find who is the winner in the year of 2014 and 2010 in the WorldCup using RDD
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd1i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd1o.PNG)
+
+**Query 2:** Show how many matches had Italy played and their qualfied teams order by year
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd2i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd2o.PNG)
+
+**Query 3:** Display the information about Winner who their QualifiedTeams equal to 24.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd3i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd3o.PNG)
+
+**Query 4:** Display the information that happened after 1950 where the Runners-Up is Netherlands.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd4i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd4o.PNG)
+
+**Query 5:** Display the information about Runners-Up| who their GoalsScored more than 30.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd5i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd5o.PNG)
