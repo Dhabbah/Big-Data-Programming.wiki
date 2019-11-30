@@ -211,3 +211,7 @@ First, we have created the RDD.
 **Output**
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/rdd5o.PNG)
+
+## Evaluation
+Implementing some queries in SparkContext, as well as RDD and data frames, is efficient.
+
