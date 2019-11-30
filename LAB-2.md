@@ -30,15 +30,137 @@ Here is the workflow for the map and reduce functions on mutual friends.
 
 ## Implementation 
 
+This code takes the dataset and performs the MapReduce on Spark. It first does the dividing part and filters the length to two. Then it creates the keys and values. Second, it will pass them to the reducer part, where we do the shuffling and reducer to have the common friends.
 
 
+![MapReduce](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task1/input.PNG)
+
+## Output
+
+Here are the files created after performing the algorithm.
+
+![MapReduce](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task1/output1-1.PNG)
+
+Here is an example of the output
+
+![MapReduce](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task1/output1-2.PNG)
+
+## Dataset
+The dataset used in this section is [here](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Source/Dataset/Task1/facebook_combined.txt).
+
+## Evaluation
+Using MapReduce on Spark to find common friends is functional and efficient. 
+
+## Conclusion
+This section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result.
 
 # Section 2: Using the data frame to analyze FIFA World Cup datasets.
 ## Objective
 - Create a data frame for the dataset we have.
 - Perform some queries on it.
-- by using Spark RDD, implement five queries, and have the result compared on Data frame.
+- by using Spark RDD, implement five queries, and have the result compared on the Data frame.
 
 ## Approach
 
+### part 1
+In order to perform some queries, we first created the data frames.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/input1.PNG)
+
+**Query 1:** Find who is the winner in the year of 2014 and 2010 in the WorldCup.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query1i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query1o.PNG)
+
+**Query 2:** Show how many matches had Italy played and their qualfied teams order by year.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query2i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query2o.PNG)
+
+**Query 3:** Find the second teams based on their matches played.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query3i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query3o.PNG)
+
+**Query 4:** Show the records for the first and last year using Max and MIN in SQL.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query4i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query4o.PNG)
+
+**Query 5:** Find how many times the cities hosted the world cup.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query5i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query5o.PNG)
+
+**Query 6:** Show all the finals in 2014 and show their times, conditions, and attendance.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query6i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query6o.PNG)
+
+**Query 7:** Find the number of all final matches.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query7i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query7o.PNG)
+
+**Query 8:** Find how many matches that held in Parque Central stadium.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query8i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query8o.PNG)
+
+**Query 9:** Find matches that Isidoro SOTA played.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query9i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query9o.PNG)
+
+**Query 10:** Find the Team initials for players who have position C.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query10i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query10o.PNG)
+
+**Query 11:** Find the stage of home teams by their years in order by the name.
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query11i.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/query11o.PNG)
+
+**Aggregate functions**
+
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/Aggregate1.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task2/Aggregate1o.PNG)
 
