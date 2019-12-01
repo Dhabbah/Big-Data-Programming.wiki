@@ -302,7 +302,7 @@ g.find("(2069)-[]->(211406247)").show()
 5. Now let us find Page Rank of our dataset. Since running Page Rank for all of it is taking time, we ran it for just 2069 (one of the vertex).
 
 ```sh
-command: results = g.pageRank(sourceId=2069,resetProbability=0.1, maxIter=20)
+results = g.pageRank(sourceId=2069,resetProbability=0.1, maxIter=20)
 results.vertices.select("id", "pagerank").show()
 ```
 
