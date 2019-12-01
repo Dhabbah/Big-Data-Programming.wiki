@@ -316,7 +316,7 @@ results.vertices.select("id", "pagerank").show()
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/4.png)
 
 
-## Importance of GraphFrames on this dataset:
+## Importance of GraphFrames on this Dataset:
 
 The goal of using graphframes in a project is to unify graph-parallel and data-parallel computation in one system with a single composable API. The GraphX here enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.
 
