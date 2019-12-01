@@ -269,20 +269,19 @@ Just like any other task, we will first import our dataset by following the step
 
 1. Create Dataframe and import the dataset by running the below command.
 
-```sh
-df_station = sqlContext.read.csv("meta-members.csv", inferSchema = True, header = True)
-df_trip = sqlContext.read.csv("member-edges.csv", inferSchema = True, header = True)
-```
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/i1.PNG)
+
 
 2. We then create our graph using the following command!
 
-```sh
-g=GraphFrame(df_station,df_trip)
-```
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/i2.PNG)
 
-3. Lets verify that our graph is working by finding the Indegree and outdegree
-g.inDegrees.show()
-g.outDegrees.show()
+
+
+3. Let us verify that our graph is working by finding the Indegree and outdegree
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/i3.PNG)
+
 
 ## Output
 
@@ -294,11 +293,10 @@ g.outDegrees.show()
 
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/2.jpg)
 
-4. We also found Motifs from one vertex:
+4. We also found Motifs from one vertex
 
-```sh
-g.find("(2069)-[]->(211406247)").show()
-```
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/i4.PNG)
+
 
 ### Output
 
@@ -306,10 +304,8 @@ g.find("(2069)-[]->(211406247)").show()
 
 5. Now let us find Page Rank of our dataset. Since running Page Rank for all of it is taking time, we ran it for just 2069 (one of the vertex).
 
-```sh
-results = g.pageRank(sourceId=2069,resetProbability=0.1, maxIter=20)
-results.vertices.select("id", "pagerank").show()
-```
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/i5.PNG)
+
 
 ### Output
 
