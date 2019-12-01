@@ -257,6 +257,11 @@ The bellow images show some output from the twitter streaming
 
 ## Objective
 
+- Using the dataset in Dataframe.
+- Creating the graph
+- Finding the InDegrees, OutDegrees, and Motifs.
+- Finding Page Rank.
+- Stating the significance of Graphx
 
 ## Approach
 We are using the GraphFrames AKA GraphX here to create graphs from our **Nashville-meetup** Dataset.
