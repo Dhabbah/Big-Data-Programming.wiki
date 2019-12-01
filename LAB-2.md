@@ -11,8 +11,8 @@
 | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/1200px-Apache_Spark_Logo.svg.png) | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/scala-logo.jpg) | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/hadoop-logo.png) | 
 
 # Introduction
-The purpose of lab 2 is to utilize spark framework. This lab focuses on **MapReduce***, spark ***Data frames***, ***Graphx Task***, and ***Streaming Task***, to analyze the data provided. Our lab has four sections. First, we are going to perform the map and reduce functions to have common friends displayed. In section 2, we will use **data frame** to analyze **FIFA World Cup** datasets. In the third section, we will use Twitter streaming to implement the WordCount on it. In the last section, we will use a dataset called **name** to implement the Spark Graphx task. 
-As a result, we will use IntelliJ to implement MapReduce on **Spark** as well as all tasks, and Scala is the language we are using for this lab. 
+The purpose of lab 2 is to utilize spark framework. This lab focuses on **MapReduce***, spark ***Data frames***, ***Graphx Task***, and ***Streaming Task***, to analyze the data provided. Our lab has four sections. First, we are going to perform the map and reduce functions to have common friends displayed. In section 2, we will use **data frame** to analyze **FIFA World Cup** datasets. In the third section, we will use Twitter streaming to implement the WordCount on it. In the last section, we will use a dataset called **Nashville-meetup** to implement the Spark Graphx task, and we will state the significance of using it. 
+As a result, we will use IntelliJ to implement MapReduce on **Spark** as well as with task-2, and Scala is the language we are using whereas task-3 and task-4 were done by python. 
 
 # Section 1: Common Friends
 ## Objective
@@ -253,11 +253,76 @@ The bellow images show some output from the twitter streaming
 ![Image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task3/tweet%20word%20count%202.JPG)
 
 
+# Section 4: Spark Graphx Implementation.
+
+## Objective
+
+
+## Approach
+We are using the GraphFrames AKA GraphX here to create graphs from our **Nashville-meetup** Dataset.
+Just like any other task, we will first import our dataset by following the steps mentioned below:
+
+1. Create Dataframe and import the dataset by running the below command.
+
+```sh
+df_station = sqlContext.read.csv("meta-members.csv", inferSchema = True, header = True)
+df_trip = sqlContext.read.csv("member-edges.csv", inferSchema = True, header = True)
+```
+
+2. We then create our graph using the following command!
+
+```sh
+g=GraphFrame(df_station,df_trip)
+```
+
+3. Lets verify that our graph is working by finding the Indegree and outdegree
+g.inDegrees.show()
+g.outDegrees.show()
+
+## Output
+
+### InDegrees
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/1.jpg)
+
+### OutDegrees
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/2.jpg)
+
+4. We also found Motifs from one vertex:
+
+```sh
+g.find("(2069)-[]->(211406247)").show()
+```
+
+### Output
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/3.jpg)
+
+5. Now let us find Page Rank of our dataset. Since running Page Rank for all of it is taking time, we ran it for just 2069 (one of the vertex).
+
+```sh
+command: results = g.pageRank(sourceId=2069,resetProbability=0.1, maxIter=20)
+results.vertices.select("id", "pagerank").show()
+```
+
+### Output
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/Task4/4.png)
+
+
+## Importance of GraphFrames on this dataset:
+
+The goal of using graphframes in a project is to unify graph-parallel and data-parallel computation in one system with a single composable API. The GraphX here enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.
+
+Our dataset is massive and using Pandas or any other regular operation, even using Excel here gets stuck but GraphX and Graphframes easily and smoothly manage the complex operations and viewing of the data and help with analytics.
+
+
 # Evaluation
-Using MapReduce on Spark to find common friends in section one is functional and efficient as well as working with  SparkContext, RDD, and data frames in section two. In the third task, we needed to have credentials to be able to receive the tweets, but other than that it worked well.
+Using MapReduce on Spark to find common friends in section one is functional and efficient as well as working with  SparkContext, RDD, and data frames in section two. In the third task, we needed to have credentials to be able to receive the tweets, but it worked well after having it. For task-4, we were able to implement Graphx; it thus took so much time, as a result of that, we implement the task in 2069, but other than that it worked smoothly.
 
 # Conclusion
-This lab was divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the second section, we have loaded the dataset into SparkContext, performed some queries, and do some comparison between RDD and Dataframes. We have created an app on twitter to have credentials in section three. Then we have created a socket to have a connection. Finally, we used tweepy to implement word count.
+This lab was divided into four sections. The first section aims to use the MapReduce algorithm on Spark to find common friends. First, we create SparkContext to read the dataset. Then we run the Mapper and reducer algorithm. After that, we display the result. In the second section, we have loaded the dataset into SparkContext, performed some queries, and do some comparison between RDD and Dataframes. We have created an app on twitter to have credentials in section three. Then we have created a socket to have a connection. Finally, we used tweepy to implement word count. Finally, we imported graphframes and pyspark in order to implement them, and we explained the importance of it.
 
 # Team Contribution:
 
@@ -287,5 +352,7 @@ This lab was divided into four sections. The first section aims to use the MapRe
 
 [5]. SQL Aggregate Functions, https://www.zentut.com/sql-tutorial/sql-aggregate-functions.
 
-[6]. The Video for this lab
+[6]. Use Case Discovery: Apache Spark Streaming with Twitter (and Python), https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
+
+[7]. The Video for this lab
 
