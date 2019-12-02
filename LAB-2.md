@@ -337,9 +337,9 @@ This lab was divided into four sections. The first section aims to use the MapRe
 
 - Github Wiki was done by Khalid Dhabbah (6)-100%
 
-- The video was done by Shah Rukh Khan (15)-50% and Awais Ahmad Khan (14)-50%
+- The video was done by Awais Ahmad Khan (14)-33.33%, Khalid Dhabbah (6)-33.33%, and Shah Rukh Khan (15)-33.33%
 
-- The report was done by Khalid Dhabbah (6)-33.33%, Awais Ahmad Khan (14)-33.33%, and Shah Rukh Khan (15)-33.33%
+- The report was done by Awais Ahmad Khan (14)-33.33%, Khalid Dhabbah (6)-33.33%, and Shah Rukh Khan (15)-33.33%
 
 # Reference
 
@@ -355,5 +355,5 @@ This lab was divided into four sections. The first section aims to use the MapRe
 
 [6]. Use Case Discovery: Apache Spark Streaming with Twitter (and Python), https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
 
-[7]. The Video for this lab
+[7]. [The video for this lab](https://drive.google.com/file/d/1V9sWB0JkiH_XoJ8jt7J-fW9qB0Hpssvs/view)
 
