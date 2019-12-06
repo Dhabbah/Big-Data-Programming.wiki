@@ -69,7 +69,7 @@ spark = SparkSession.builder.appName("ICP7").getOrCreate()
 spark.sparkContext.setLogLevel("ERROR")
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/1.JPG)
 
 **Second**, I loaded the dataset using sparkContext.
 
@@ -79,7 +79,7 @@ spark.sparkContext.setLogLevel("ERROR")
 ICP = spark.read.load("D:/Datasets/Classification/adult.csv", format="csv", header=True, delimiter=",")
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/2.JPG)
 
 ***Note:*** To load the dataset, I followed the same step for all the questions.
 
@@ -93,7 +93,7 @@ import pandas as pd
 pd.DataFrame(ICP.take(4), columns=ICP.columns).transpose()
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/3.JPG)
 
 
 Then I have selected the numeric features using the following command:
@@ -103,7 +103,7 @@ ICP = ICP.select("age","fnlwgt","capital-gain","capital-loss","education-num","h
 ICP.show()
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/4.JPG)
 
 
 I used the below command to display how many rows in this dataset.
@@ -113,7 +113,7 @@ print("The number of rows: ")
 ICP.count()
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/5.JPG)
 
 Now, to train a model I needed to have features for training which I have already chosen, and a target that I wanted to predict.
 
@@ -127,7 +127,7 @@ indexer = StringIndexer(inputCol="income", outputCol="label")
 ICP7 = indexer.fit(ICP).transform(ICP) 
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/6.JPG)
 
 Then change all the features to an integer, and use vector assembler.
 
@@ -149,7 +149,7 @@ VAssembler = VectorAssembler(inputCols=ICP7.columns[:5], outputCol="features")
 ICP7 = VAssembler.transform(ICP7)
 ```
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/7.JPG)
 
 **Finally**, I selected the label, which is our target, and the features. Then I split the data 70% for training and 30% for testing.
 
@@ -160,32 +160,32 @@ ICPx = ICP7.select("label", "features")
 X_train, x_test = ICPx.randomSplit([0.7, 0.3])
 ```
 
-![image]()
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/8.JPG)
 
 
 ### Naïve Bayes
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/9.JPG)
 
 ### Output
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/10.JPG)
 
 To show the accuracy
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/11.JPG)
 
 ### Decision Tree
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/12.JPG)
 
 ### Random Forest
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/13.JPG)
 
 ## Part 2: Clustering
 
-![image](image)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/14.JPG)
 
 ## Part 3: Linear and Logistic Regression
 
@@ -193,12 +193,25 @@ For this part, I used a continuous feature for the linear regression whereas I u
 
 ### Linear Regression
 
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/15.JPG)
+
+### Output
+
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/16.JPG)
+
 ### Logistic Regression
 
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/17.JPG)
 
 # Limitations: 
 - There were no limitations.
 
 # References
-1. 
+1. http://spark.apache.org/docs/1.4.1/mllib-guide.html
+
+2. http://www.slideshare.net/jeykottalam/mllib
+
+3. http://www.slideshare.net/Hadoop_Summit
+
+4. http://www.slideshare.net/rahuldausa/introduction-to-machine-  learning
 
