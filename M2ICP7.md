@@ -4,7 +4,7 @@
 | :------: | :------: |
 | ![image1](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png) | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/logo/1.jpg?raw=true) | 
 
-[a Video Link](https://youtu.be/3o6k0r2m7Tg)
+[The Video Link](https://youtu.be/9lSRRVkw910)
 
 # Introduction
 This ICP aims to utilize machine learning algorithms using Python. Machine learning is a subfield of AI, which allows us to create models that learn from data sets.  I used Pyspark to implement it in python.
