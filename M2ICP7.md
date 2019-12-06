@@ -154,38 +154,36 @@ ICP7 = VAssembler.transform(ICP7)
 **Finally**, I selected the label, which is our target, and the features. Then I split the data 70% for training and 30% for testing.
 
 ```sh
-# Split the crime dataset into training and testing data sets
+# Split the dataset into training and testing data sets
 ICPx = ICP7.select("label", "features")
 # Split the crime dataset into training and testing data sets
 X_train, x_test = ICPx.randomSplit([0.7, 0.3])
 ```
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/8.JPG)
-
 
 ### Naïve Bayes
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/9.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/8.JPG)
 
 ### Output
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/10.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/9.JPG)
 
 To show the accuracy
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/11.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/10.JPG)
 
 ### Decision Tree
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/12.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/11.JPG)
 
 ### Random Forest
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/13.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/12.JPG)
 
 ## Part 2: Clustering
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/14.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/13.JPG)
 
 ## Part 3: Linear and Logistic Regression
 
@@ -193,15 +191,20 @@ For this part, I used a continuous feature for the linear regression whereas I u
 
 ### Linear Regression
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/15.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/14.JPG)
 
 ### Output
 
-![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/16.JPG)
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/15.JPG)
 
 ### Logistic Regression
 
+![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/16.JPG)
+
+### Output
+
 ![image](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/M2ICP7/Documentation/17.JPG)
+
 
 # Limitations: 
 - There were no limitations.
@@ -213,5 +216,5 @@ For this part, I used a continuous feature for the linear regression whereas I u
 
 3. http://www.slideshare.net/Hadoop_Summit
 
-4. http://www.slideshare.net/rahuldausa/introduction-to-machine-  learning
+4. http://www.slideshare.net/rahuldausa/introduction-to-machine-learning
 
