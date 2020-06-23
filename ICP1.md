@@ -1,9 +1,4 @@
 **Topic** ICP 1
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 14 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This wiki explains what I have implemented in ICP-1 Big Data Programming. For this ICP, I had to use Cloudera in Oracle VM VirtualBox. Cloudera provides software, such as Hadoop, Hive, Hbase, Hue and so on.
