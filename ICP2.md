@@ -1,9 +1,6 @@
 # Topic ICP 2 (Using MapReduce to count words) 
 # Students Information
 
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 14 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This wiki explains what I have implemented for ICP-2 Big Data Programming. MapReduce is used for this ICP.
